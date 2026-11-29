@@ -4,7 +4,7 @@ Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=MZTZ5
 Tags: block, Avatar, Author, Image, Profile
 Requires at least: 6.1
 Tested up to: 7.1.0
-Stable tag: 2.2.1
+Stable tag: 2.2.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -72,6 +72,10 @@ If you have added CSS to your theme you may have to update it for this upgrade (
 7. Advance Gutenberg blocks options
 
 == Changelog ==
+
+2.2.2
+Security update: Upgrade to the latest version to fix stored XSS when displaying user email addresses with the [show_avatar] shortcode.
+
 
 2.2.1
 Fixed card style attributes escaping and validation in shortcode and block to prevent stored XSS
