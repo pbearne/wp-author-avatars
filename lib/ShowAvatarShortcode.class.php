@@ -262,7 +262,7 @@ class ShowAvatarShortcode {
 
 						case 'show_email':
 							$userEmail = get_the_author_meta( 'user_email', $id );
-							$email     = "<div class='email'><a href='mailto:" . $userEmail . "''>" . $userEmail . "</a></div>";
+							$email     = '<div class="email"><a href="' . esc_url( 'mailto:' . $userEmail ) . '">' . esc_html( $userEmail ) . '</a></div>';
 							if ( empty( $email ) ) {
 								$extraClass .= 'email-missing';
 							} else {
